@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #2c0e0e; 
+    color: #fdf5e6;
+    font-family: 'Georgia', serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.slide {
+    position: absolute;
+    width: 85%;
+    max-width: 350px; /* Constrains width on larger phones */
+    height: 80vh;
+    display: flex;
+    flex-direction: column; /* Stacks image on top, text below */
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+    background: #3d1f1f;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.slide.active {
+    opacity: 1;
+    z-index: 10;
+}
+
+/* This keeps the image centered and sized correctly */
+.photo-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.main-photo {
+    max-width: 90%; /* Keeps it from hitting the edges */
+    max-height: 300px; /* Limits height so text stays visible */
+    height: auto;
+    object-fit: cover;
+    border: 10px solid white; /* Polaroid look */
+    border-bottom: 30px solid white; /* Extra space at bottom of photo */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transform: rotate(-2deg); /* Adds that "scrapbook" tilt */
+}
+
+.text-container {
+    width: 100%;
+}
+
+.message-box p {
+    font-style: italic;
+    line-height: 1.6;
+    font-size: 1rem;
+    color: #e0c397;
+}
+
+h2 {
+    color: #d4af37;
+    margin: 10px 0 5px 0;
+    font-size: 1.5rem;
+}
+
+.gallery img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border: 3px solid white;
+}
+
